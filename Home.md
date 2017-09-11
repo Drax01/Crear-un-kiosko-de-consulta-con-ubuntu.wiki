@@ -41,6 +41,8 @@ Cree un usuario que se llama Biblioteca, para que las personas que realicen las 
 
 for i in {1..10000};do chromium-browser --app=http://facebook.com --start-fullscreen;done
 
+## Nota: cambie la url facebook por la url que usted requiere.
+
 guardamos nuestro script puede ser con el nombre kiosko.sh y lo copiamos en la raíz de la carpeta personal del perfil del usuario que en este caso seria el de Bilbioteca,recuerde darle permisos de ejecución con el comando:
 
 chmod +x kiosko.sh
