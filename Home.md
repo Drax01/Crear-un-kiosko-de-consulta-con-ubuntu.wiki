@@ -34,9 +34,11 @@ Adicionalmente vamos a deshabilitar la hibernación  automática de ubuntu, vamo
 Cree un usuario que se llama Biblioteca, para que las personas que realicen las consultas siempre tengan activo y disponible el navegador web en el escritorio vamos a crear el siguiente script:
 
 #!/bin/bash
+
 #Realziardo por: José Daniel Cardona Nogueira
 
 #Utilizamos for para mantener el proceso vivo y se ejecute en pantalla completa
+
 for i in {1..10000};do chromium-browser --app=http://facebook.com --start-fullscreen;done
 
 guardamos nuestro script puede ser con el nombre kiosko.sh y lo copiamos en la raíz de la carpeta personal del perfil del usuario que en este caso seria el de Bilbioteca,recuerde darle permisos de ejecución con el comando:
