@@ -11,7 +11,9 @@ La idea es utilizar un equipo de bajo recursos que sea todavía funcional y pode
 El sistema operativo que voy a utilizar es un GNU/Linux, los linux en general son livianos lo que los hace pesados son las aplicaciones que corra en segundo plano y el escritorio que tiene instalado, así que instalare Ubuntu, pero cambiando el escritorio, un escritorio recomendado es: Xfce, para instalarlo utilice los siguientes comandos:
 
 sudo apt update
+
 sudo apt install xfce4
+
 sudo apt install -f
 
 cierre sesión, seleccione el escritorio xfce y loguese, para ver como se realiza este procedimiento recomiendo la siguiente URL: https://www.youtube.com/watch?v=g4GTL3U9pw8 del canal de Ana Santos.
